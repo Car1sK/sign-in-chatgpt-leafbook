@@ -1,0 +1,28 @@
+{
+  "name": "sign-in-chatgpt-leafbook",
+  "version": "0.3.4",
+  "private": true,
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://github.com/Car1sK/sign-in-chatgpt-leafbook",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Car1sK/sign-in-chatgpt-leafbook.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/local"
+  ],
+  "scripts": {
+    "build": "npm run build -w @siwc/local && node scripts/bundle.mjs",
+    "test": "node --test \"packages/local/test/*.test.mjs\" \"test/*.test.mjs\"",
+    "check": "node scripts/bundle.mjs --check"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "5.9.3",
+    "esbuild": "0.28.2"
+  }
+}

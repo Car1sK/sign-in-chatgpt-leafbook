@@ -1,0 +1,64 @@
+[
+  {
+    "name": "graceful-fs",
+    "version": "4.2.12",
+    "license": "BlueOak-1.0.0",
+    "source": "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.12.tgz",
+    "integrity": "sha512-iuyGF2E4oafQfPsRrG2wtY2ILupMhvtdrhzrxB+0VcjsPpSPttpfYdjnGFGsTi5MaJFjI1jOKHPQ6UTbTj9TAw==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "name": "jose",
+    "version": "6.3.0",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/jose/-/jose-6.3.0.tgz",
+    "integrity": "sha512-LlJZRLi7aBKfJWPFaikQ28HrxWWDU6a0j6zW0L/N+4rpZ5zdTWuf6QlBwGlsJufZuh/rajqt1Hx4JIZ6LaSqFg==",
+    "notices": [
+      "LICENSE.md"
+    ]
+  },
+  {
+    "name": "openai",
+    "version": "7.71.0",
+    "license": "Apache-2.0",
+    "source": "https://registry.npmjs.org/openai/-/openai-7.71.0.tgz",
+    "integrity": "sha512-kvKhj1q0VhpW+hL4ABELLvOrneaWuBQ16gtj+BvjMwz7vSWneZIwoR1Dhah/eEM7wtt9UuoiD6+BoV3tJbG8CA==",
+    "notices": [
+      "LICENSE",
+      "src/_vendor/partial-json-parser/LICENSE",
+      "src/internal/qs/LICENSE.md"
+    ]
+  },
+  {
+    "name": "proper-lockfile",
+    "version": "4.1.2",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/proper-lockfile/-/proper-lockfile-4.1.2.tgz",
+    "integrity": "sha512-TjNPblN4BwAWMXU8s9AEz4JmQxnD1NNL7bNOY/AKUzyamc379FWASUhc/K1pL2noVb+XmZKLL68cjzLsiOAMaA==",
+    "notices": [
+      "LICENSE"
+    ]
+  },
+  {
+    "name": "retry",
+    "version": "0.12.0",
+    "license": "MIT",
+    "source": "https://registry.npmjs.org/retry/-/retry-0.12.0.tgz",
+    "integrity": "sha512-9LkiTwjUh6rT555DtE9rTX+BKByPfrMzEAtnlEtdEwr3Nkffwiihqe2bWADg+OQRjt9gl6ICdmB/ZFDCGAtSow==",
+    "notices": [
+      "License"
+    ]
+  },
+  {
+    "name": "signal-exit",
+    "version": "3.0.7",
+    "license": "ISC",
+    "source": "https://registry.npmjs.org/signal-exit/-/signal-exit-3.0.7.tgz",
+    "integrity": "sha512-wnD2ZE+l+SPC/uoS0vXeE9L1+0wuaMqKlfz9AMUo38JsyLSBWSFcHR1Rri62LZc12vLr1gb3jl7iwQhgwpAbGQ==",
+    "notices": [
+      "LICENSE.txt"
+    ]
+  }
+]
